@@ -1,0 +1,19 @@
+{
+    "student_name": "Aisha",
+    "student_id": "S101",
+    "monthly_budget_aed": 100.0,
+    "subscriptions_list": [
+        {
+            "service_name": "Netflix",
+            "price_aed": 45.0,
+            "billing_cycle": "monthly",
+            "renewal_date": "2026-12-10"
+        },
+        {
+            "service_name": "Spotify",
+            "price_aed": 20.0,
+            "billing_cycle": "monthly",
+            "renewal_date": "2026-12-20"
+        }
+    ]
+}
